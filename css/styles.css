@@ -1,0 +1,183 @@
+body {
+    margin: 0;
+    text-align: center;
+    font-family: Merriweather, sans-serif;
+    color: #40514E
+}
+
+/* Headings */
+
+h1 {
+    margin-top: 50px auto 0 auto;
+    font-family: Cinzel, serif;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 5.5rem;
+    color: #457A4C;
+}
+
+h2 {
+    font-family: Merriweather, serif;
+    font-weight: 200;
+    font-style: normal;
+    font-size: 3rem;
+    color: #1B1F1A
+}
+
+h3 {
+    font-family: Merriweather, serif;
+    font-weight: 200;
+    font-style: normal;
+    font-size: 2rem;
+    color: #1B1F1A
+}
+
+h4 {
+    font-family: Cinzel, serif;
+    font-weight: 500;
+    font-style: normal;
+    font-size: 1.25rem;
+    color: #457A4C
+}
+
+h5 {
+    font-family: Cinzel, serif;
+    font-weight: 500;
+    font-style: normal;
+    font-size: 1.1rem;
+    color: #457A4C
+}
+
+/* Images */
+.mevlana-img {
+    padding: 40px;
+    align-items: center;
+}
+
+.shaykh-nazim-img {
+    display: flex;
+    padding: 40px;
+    align-items: center;
+}
+
+/*Home Div Containers*/
+
+.top-divider {
+    margin: 30px;
+    width: 100%;
+}
+
+.main-title {
+    position: relative;
+    padding: 50px 20px;
+    background-image:
+        linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)),
+        url("../img/library.jpg");
+    background-size: cover;
+    background-position: center;
+    /*background-color: #F3F6F4;
+    position: relative;
+    padding-top: 50px;*/
+}
+
+.main-title * {
+    color: #FFFFFF;
+    text-shadow: 0 2px 4px rgba(0, 0, 0, 0.8)
+}
+
+.main-content-text {
+    display: flex;
+    flex-direction: column;
+}
+
+/* Navigation */
+.nav-bar {
+    background-color: #F3F6F4;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.nav-button {
+    background-color: #457A4C;
+    color: #FFFFFF;
+    border: none;
+    border-radius: 8px;
+    padding: 8px 16px;
+    cursor: pointer;
+    text-decoration: none;
+    display: inline-block;
+}
+
+.nav-button:hover {
+    background-color: #335C39;
+}
+
+/* Remedies Page*/
+
+.main-subtitle-text {
+    font-size: 1.5rem;
+    font-family: Cinzel, serif;
+}
+
+.remedies-body {
+    margin: 10px;
+    text-align: center;
+    font-family: Merriweather, sans-serif;
+    color: #40514E
+}
+
+/* Table Styling */
+
+.remedies-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 35px;
+}
+
+td, th {
+    border: 2px solid #457A4C;
+    padding: 8px;
+    text-align: center;
+}
+
+tr:nth-child(even) {
+    background-color: #D5E0D7;
+}
+
+tr:hover {
+    background-color: #ddd;
+}
+
+th {
+    padding-top: 12px;
+    padding-bottom: 12px;
+    background-color:#457A4C;
+    color: white;
+}
+
+td ul {
+    text-align: left;
+}
+
+/* Page Divider */
+
+hr {
+    border: none;
+    border-top: 1px solid #D5E0D7;
+}
+
+/*Health Tips Page*/
+.health-tips-grid{
+    display: grid;
+    grid-template-columns: autofit;
+}
+
+/* Footer */
+
+.footer {
+    background-color: #F3F6F4;
+    padding: 16px;
+    font-weight: bold;
+    font-size: 0.8rem;
+}
